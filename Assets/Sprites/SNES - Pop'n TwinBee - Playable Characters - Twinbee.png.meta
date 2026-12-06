@@ -1,0 +1,1498 @@
+fileFormatVersion: 2
+guid: e435d7afb05e85644b2d73366dce80dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2639673057404246818
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueTwinBeeFront
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 346
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed42042075ffd5bd0800000000000000
+      internalID: -2639673057404246818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 289
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c99dbff98277c4b46a0e106639b4c1a7
+      internalID: 1953390777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_2
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 287
+        width: 61
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b4e66358a60a448bb1000c0cce0543
+      internalID: 623686604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 289
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7956ca863b7a8f4c98e6da1215784a5
+      internalID: 1929633434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_4
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 287
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d2d6bc2dedd3e4685bed03c2dc1c49
+      internalID: -296217994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee30
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 313
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d23d8a8d2957d418ec4d580d23f4a9
+      internalID: -476180549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee60
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 312
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9fdbadb64881343bc23bab5a9912a2
+      internalID: 1460876569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 280
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5554511d26c96439c920a2434f7b7a
+      internalID: 1132476664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_8
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 282
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84960fb4b6699434681a3a875578be1a
+      internalID: 727156408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 282
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8268617e6dd12914abf1ea3e9389696c
+      internalID: -47664907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_10
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 278
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff79b726242dfaa4586e91ef734cc876
+      internalID: -22258897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 280
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6587be58180d2014c94f46aeb0c9f743
+      internalID: 809804936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_12
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 279
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c813eb958e7c11a449ebbed2515235ba
+      internalID: 856321061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 239
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b8e7a1a776c46418370302d70d310f
+      internalID: -1440269015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 243
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f00b2bed5330b4895c01023ac37c03
+      internalID: -823664139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_17
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 242
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1071991856529c040bb8ae2cef1d754b
+      internalID: -1013418778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 240
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2252a9925bb228949b5319b765e64366
+      internalID: -144570908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_19
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 240
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44416b81916115f49acda33979ced17d
+      internalID: -40308553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_20
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 237
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 489c8f02de10ba84991311d6b06a4205
+      internalID: 1604572903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_21
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 194
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5784e7991c018d14bb9934a2eb5d123e
+      internalID: -196804111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_22
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 195
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bf06276cdb75f4699a7ddd34ebed52
+      internalID: 907649726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_23
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 203
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e629f5c5572ec9c428fa61d3ebea5aeb
+      internalID: -1295276545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 191
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca983355f9810943919aa8cc340dfe7
+      internalID: -612482374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_25
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 193
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40938d3c2c2d78647aefa86f6ec0d6e8
+      internalID: 1693266019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 192
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c08acb66d27d32d4c8b0b9f17c2988d2
+      internalID: -1984186502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_27
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 194
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05078d45d0ce5534b8227054d01b7a45
+      internalID: -608397369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_28
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 194
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0abd84043bcba4b4c8810b452f3ad6dc
+      internalID: -1195482291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 193
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a6bd8cc826cb7144a79c9e0a4b54ca7
+      internalID: -1250272233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866e5b2521fbb5a4eb534177b0e2ef41
+      internalID: 695161911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_31
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 154
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a3cc8c6d34b3cd4899c3f16c081a216
+      internalID: -867116959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_32
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 152
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795bd5320dba8044a9354ed2fe900066
+      internalID: -1922604018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_33
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 152
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5210cb415df7c1745971de2a33c2fc84
+      internalID: -368726706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_34
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 153
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658ecea6c51b1974ca1abd74921a7bd2
+      internalID: -1697640169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_35
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 101
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9172bd4f590c0be45b84b59a77ffb3c7
+      internalID: 796611478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_36
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 144
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f1ce9275249794795535a81df48f26
+      internalID: 1662811146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_37
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 143
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984769d843bf2ba428ff964bf55d58f0
+      internalID: 977357788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_38
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 143
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 823de668e19b89142b61802e42570cbf
+      internalID: 991111064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_39
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 116
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41cbefc6f284cb54d955f1ff7b6dec4e
+      internalID: 1076850493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_40
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 114
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e995db767cf674342836a75431c7c234
+      internalID: -959518704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_41
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 113
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d59828f87546594eadfcaf2b7112f15
+      internalID: 104053179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_42
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 114
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b23c859443fd4741914b2974ac2eed4
+      internalID: -937869120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_43
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 114
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f36e59f836555047817317196364bf3
+      internalID: 1127949770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_44
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 73
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09793f341fd65b4b95c8918036abd40
+      internalID: 182996548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_45
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 76
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76095ed67dd843446a0ed97540463417
+      internalID: 105937686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_46
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 73
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d402431368e86a649a2cc301325656a4
+      internalID: 243983777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_47
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 74
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c0e6f998e476a46becc10971ba70d5
+      internalID: 2057554002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_48
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 75
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea255dfeaba14e48bb84951adf8730e
+      internalID: -1161342292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_49
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 18
+        width: 253
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68795633e25af074c9d1949638e1c203
+      internalID: -611843249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_50
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 33
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd8349600ebae64ea6105e422d35523
+      internalID: -483564239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_51
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 35
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbccea15c75e82943af48453a0d58816
+      internalID: -1106479682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_52
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 10
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 989c1d33f0afc354e8c459118a81f6f1
+      internalID: -840072412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_53
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 9
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ef87d6a7414904e9ce0731a06a5000
+      internalID: -5817733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_54
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 9
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3752835dc48ca4fb20f045156e7549
+      internalID: 1458794864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_55
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 9
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be64024e365a9c469857d985b208db6
+      internalID: -623948188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_56
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd5d99f1e22a7e478b6665c7794d851
+      internalID: 722009457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_57
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 9
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f490862bf353f0247b61797ab32aea1c
+      internalID: -471498684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_58
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 8
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03fbc26ebdc55e049a0348d23d6d13e9
+      internalID: 1706740509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_59
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 10
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e65332491855df40b2371fc891f90a2
+      internalID: -844544048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Pop'n TwinBee - Playable Characters - Twinbee_60
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 12
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1664a870730d0674a9bd929a9e123ff2
+      internalID: -1222143615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 866d85055790f4d4491ed221dec5edd1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      BlueTwinBee30: -476180549
+      BlueTwinBee60: 1460876569
+      BlueTwinBeeFront: -2639673057404246818
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_1: 1953390777
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_10: -22258897
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_11: 809804936
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_12: 856321061
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_13: 1243394173
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_14: -359628380
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_15: -1440269015
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_16: -823664139
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_17: -1013418778
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_18: -144570908
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_19: -40308553
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_2: 623686604
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_20: 1604572903
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_21: -196804111
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_22: 907649726
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_23: -1295276545
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_24: -612482374
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_25: 1693266019
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_26: -1984186502
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_27: -608397369
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_28: -1195482291
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_29: -1250272233
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_3: 1929633434
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_30: 695161911
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_31: -867116959
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_32: -1922604018
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_33: -368726706
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_34: -1697640169
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_35: 796611478
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_36: 1662811146
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_37: 977357788
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_38: 991111064
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_39: 1076850493
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_4: -296217994
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_40: -959518704
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_41: 104053179
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_42: -937869120
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_43: 1127949770
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_44: 182996548
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_45: 105937686
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_46: 243983777
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_47: 2057554002
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_48: -1161342292
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_49: -611843249
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_50: -483564239
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_51: -1106479682
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_52: -840072412
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_53: -5817733
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_54: 1458794864
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_55: -623948188
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_56: 722009457
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_57: -471498684
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_58: 1706740509
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_59: -844544048
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_60: -1222143615
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_7: 1132476664
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_8: 727156408
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee_9: -47664907
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
